@@ -1,0 +1,206 @@
+{
+  "longitude": -119.72579979999999,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/NEXT+BUILT/data=!4m7!3m6!1s0x80945fe729529bbf:0x722f5830e522659e!8m2!3d36.769672!4d-119.7257998!16s%2Fg%2F11z2vzhng5!19sChIJv5tSKedflIARnmUi5TBYL3I?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "8227892011255096734",
+  "title": "NEXT BUILT",
+  "categories": [
+    "Construction company",
+    "Bathroom remodeler",
+    "General contractor",
+    "HVAC contractor",
+    "Kitchen remodeler",
+    "Remodeler",
+    "Roofing contractor"
+  ],
+  "category": "Construction company",
+  "address": "2025 N Gateway Blvd Ste 102, Fresno, CA 93727",
+  "open_hours": {
+    "Friday": [
+      "9 AM–5 PM"
+    ],
+    "Monday": [
+      "9 AM–5 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–5 PM"
+    ],
+    "Tuesday": [
+      "9 AM–5 PM"
+    ],
+    "Wednesday": [
+      "9 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 579-8997",
+  "plus_code": "Q79F+VM Fresno, California",
+  "review_count": 25,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 25
+  },
+  "latitude": 36.769672,
+  "longtitude": -119.72579979999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvKnYsgyQkJFCpwGb82h0eB5MPiXxrqy9wARaKOV1heisTyENW6MqDUjFZ1gwZNFbzcVbvhWmimcC5ilwx8R9VYVhj4UCCGToGHTcJk_CqxWDa7Rrd-S0qGNEfCYHyobu0pWZahffFaHMl=w408-h544-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945fe729529bbf:0x722f5830e522659e",
+  "street_view_url": "",
+  "place_id": "ChIJv5tSKedflIARnmUi5TBYL3I",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "106452899180438513151",
+    "name": "NEXT BUILT (Owner)",
+    "link": "https://www.google.com/maps/contrib/106452899180438513151"
+  },
+  "complete_address": {
+    "borough": "McLane",
+    "street": "2025 N Gateway Blvd Ste 102",
+    "city": "Fresno",
+    "postal_code": "93727",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Adreana Arreola",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJQ-kXGhMWUzY1_tCbl7CCQ2JGEAJek7BUSRtb0alB2V4I43A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I highly recommend this construction company for anyone looking for reliable and professional service. They are incredibly helpful throughout the entire process, always listening to your needs and offering expert advice. The team works efficiently and with great attention to detail, ensuring that every project is completed on time and to the highest standards. Their dedication and hard work truly make a difference, and I’m proud to support such a trustworthy company.",
+      "Images": null,
+      "When": "8 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25obk1tcHdkVVpqUkZCclVYRlFPR3R6TjNWVFRHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/116126105600600568683/reviews?hl=en-US",
+      "posted_at_unix_micros": 1775016054083586,
+      "updated_at_unix_micros": 1775016054083586,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I highly recommend this construction company for anyone looking for reliable and professional service. They are incredibly helpful throughout the entire process, always listening to your needs and offering expert advice. The team works efficiently and with great attention to detail, ensuring that every project is completed on time and to the highest standards. Their dedication and hard work truly make a difference, and I’m proud to support such a trustworthy company.",
+      "text_translated": "",
+      "published_at": "2026-04-01T04:00:54.083586Z"
+    },
+    {
+      "Name": "Susana Medina",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIcLxXJ6e65LpvgJSm2UntWKh75GckEzHf5zWX18uoFSStyiA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Loved the work.  Very professional",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xjNFJrTnZUWGRFVUdsWFVrVkdNRjlIT1hSb09HYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104653727277640820887/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792344584922113,
+      "updated_at_unix_micros": 1792344584922113,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Loved the work.  Very professional",
+      "text_translated": "",
+      "published_at": "2026-10-18T17:29:44.922113Z"
+    },
+    {
+      "Name": "Candy Rivas",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW7XlL8BV07pf8WSUPGvbN5fsjPfHgLJB3auQumdfHFTxGiAR6b=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent customer service and very professional. They really listen to their customers and actually care. Something that stands out with this company is that they are very easy to communicate with and very accessible.",
+      "Images": null,
+      "When": "8 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCMU9UTmZTMEp1Ym1NNFpub3hUMlZEVERNNWEyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110364710348729115048/reviews?hl=en-US",
+      "posted_at_unix_micros": 1775107910071041,
+      "updated_at_unix_micros": 1775108238944272,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent customer service and very professional. They really listen to their customers and actually care. Something that stands out with this company is that they are very easy to communicate with and very accessible.",
+      "text_translated": "",
+      "published_at": "2026-04-02T05:31:50.071041Z"
+    },
+    {
+      "Name": "Luis Salazar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLBKI-lBakcmu-dGv2RiP86nanBHuFvkKfx2ZrUFbukSmUn7g=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent  job, great people.\n100% recommend. Trustable,  very honest people. Great price",
+      "Images": null,
+      "When": "6 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xbVptOHllVjh5Ym5Cc1kwOU5lVWRmZEZGVk9HYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107683793823605876653/reviews?hl=en-US",
+      "posted_at_unix_micros": 1780612821915596,
+      "updated_at_unix_micros": 1780612821915596,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent  job, great people.\n100% recommend. Trustable,  very honest people. Great price",
+      "text_translated": "",
+      "published_at": "2026-06-04T22:40:21.915596Z"
+    },
+    {
+      "Name": "Salvador Espinoza",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjV5KrXKolYaSWfaHjSzn8jKghwQyTw-kALeCdC5GUuKEMh-BeGn=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I couldn’t be happier with my bathroom remodel! The craftsmanship is absolutely top-notch every detail was done with precision and care, and it really shows in the final result. The crew was highly skilled, professional, and clearly very knowledgeable about their work, which gave me a lot of confidence throughout the entire process. A special thank you to Juan, who truly stood out. He was incredibly knowledgeable, patient, and understanding from start to finish. He went above and beyond to make sure everything met and even exceeded my expectations. His dedication and attention to detail made all the difference. If you’re looking for quality work and a team that genuinely cares, I highly recommend them. 5 stars all the way!",
+      "Images": null,
+      "When": "8 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKcGJFeFpaSFZZWjB4SlRqQm9hMDlGUVc1b1FtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/109437301901205644363/reviews?hl=en-US",
+      "posted_at_unix_micros": 1775014351836213,
+      "updated_at_unix_micros": 1775014351836213,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I couldn’t be happier with my bathroom remodel! The craftsmanship is absolutely top-notch every detail was done with precision and care, and it really shows in the final result. The crew was highly skilled, professional, and clearly very knowledgeable about their work, which gave me a lot of confidence throughout the entire process. A special thank you to Juan, who truly stood out. He was incredibly knowledgeable, patient, and understanding from start to finish. He went above and beyond to make sure everything met and even exceeded my expectations. His dedication and attention to detail made all the difference. If you’re looking for quality work and a team that genuinely cares, I highly recommend them. 5 stars all the way!",
+      "text_translated": "",
+      "published_at": "2026-04-01T03:32:31.836213Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
